@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them as below, and also cite the original data sources listed in each dataset card."
+title: "India Hydrology Datasets for Google Earth Engine"
+version: "1.0.0"
+date-released: 2026-12-01
+license: CC-BY-4.0
+repository-code: "https://github.com/hpmadival/india-hydro-gee-datasets"
+authors:
+  - family-names: Madival
+    given-names: Harshit Prakash
+    affiliation: "Department of Water Resources and Ocean Engineering, National Institute of Technology Karnataka, Surathkal"
+keywords:
+  - Google Earth Engine
+  - Karnataka
+  - tanks and lakes
+  - surface water
+  - shoreline change
+  - coastal erosion
+  - India
