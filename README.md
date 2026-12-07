@@ -12,6 +12,8 @@ Department of Water Resources and Ocean Engineering, NITK Surathkal
 |---|---|---|---|---|
 | Karnataka Tanks and Lakes Inventory | Polygons of every tank, lake and reservoir over 1 ha, with water history | 1984 to 2025 | GEE FeatureCollection, GeoPackage, CSV | [karnataka-tanks-lakes](karnataka-tanks-lakes/) |
 | Karnataka Coast Shoreline Change | Yearly shorelines and erosion or accretion rates every 100 m | 1988 onwards | GEE FeatureCollection, GeoPackage, CSV | [karnataka-shoreline-change](karnataka-shoreline-change/) |
+| Mangrove Area in Karnataka Estuaries | Yearly mangrove area in 10 estuaries, cross-checked with a radar map | 1984 to 2023 | GEE FeatureCollection, GeoPackage, CSV | [karnataka-estuary-mangroves](karnataka-estuary-mangroves/) |
+| Karnataka River Mouth Migration | Yearly mouth status, position and width for 10 estuaries, with migration rates | 1988 onwards | GEE FeatureCollection, GeoPackage, CSV | [karnataka-river-mouths](karnataka-river-mouths/) |
 
 ## How each folder is laid out
 
